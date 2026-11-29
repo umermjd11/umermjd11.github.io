@@ -33,6 +33,10 @@ main:
   - title: "CV"
     url: /cv/
     exclude: false
+
+  - title: "3D Museum"
+    url: /museum/
+    exclude: false
     
   # - title: "Guide"
   #   url: /markdown/

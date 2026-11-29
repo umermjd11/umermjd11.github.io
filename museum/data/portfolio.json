@@ -1,0 +1,374 @@
+[
+  {
+    "section": "Deep Learning",
+    "title": "Simple CNN models - Happyface and Digit hand Signs",
+    "url": "https://github.com/umermjd11/DLC4W1A2",
+    "summary": "This repository highlights projects showcasing deep learning applications using TensorFlow and Keras. - Focuses on convolutional neural networks (ConvNets) for image classification tasks. - Demonstrates practical use of both the Sequential and Functional APIs for model development.",
+    "tech": [
+      "DL Code",
+      "TensorFlow",
+      "Python",
+      "Keras"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "ResNet - Digit hand Signs",
+    "url": "https://www.kaggle.com/code/umermjd11/resnet-hand-digits",
+    "summary": "The Kaggle notebook demonstrate the developement, training, and testing of ResNet Model using TensorFlow and Keras. The validation accuracy of 100% is achieved by best model using checkpoints.",
+    "tech": [
+      "Kaggle Notebook",
+      "DL Code",
+      "TensorFlow",
+      "Python",
+      "Keras"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Transfer Learning using MobileNet - alpaca, non-alpaca dataset",
+    "url": "https://github.com/umermjd11/DLC4M2A2/tree/main",
+    "summary": "The project demonstrate the developement, training, and testing of MobileNet Model using TensorFlow and Keras through Transfer Learning for alpaca, non-alpaca dataset.",
+    "tech": [
+      "DL Code",
+      "TensorFlow",
+      "Python",
+      "Keras",
+      "Kaggle Notebook"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Object Detection using yolov2",
+    "url": "https://github.com/umermjd11/DLC4M3A1/blob/master/Autonomous_driving_application_Car_detection_v3tf2.ipynb",
+    "summary": "This notebook demonstrates object detection using YOLOv2, leveraging technologies such as TensorFlow for deep learning and the PIL library for image processing to identify and classify objects with bounding boxes for 80 classes supported by the COCO dataset. Users can process any input image, visualize detection results, and benefit from the model's efficiency and versatility in real-time applicat",
+    "tech": [
+      "DL Code",
+      "TensorFlow",
+      "Python",
+      "Keras",
+      "PIL"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Image segmentation using Unet",
+    "url": "https://www.kaggle.com/code/umermjd11/unet-image-segmentation",
+    "summary": "This project focuses on developing and optimizing a U-Net model for image segmentation tasks. It involves training on RGB images paired with corresponding masks to accurately segment images.",
+    "tech": [
+      "Kaggle Notebook",
+      "TensorFlow",
+      "Python",
+      "Keras"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Face recognition using facenet",
+    "url": "https://github.com/umermjd11/DLC4M4A1/blob/master/Face_Recognition.end.2024.ipynb",
+    "summary": "This project implements a state-of-the-art facial recognition system using the FaceNet model, which generates 512-dimensional embeddings of face images to perform verification and recognition tasks.",
+    "tech": [
+      "DL Code",
+      "TensorFlow",
+      "Python",
+      "Keras",
+      "PIL"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "DL Art - Neural Style Transfer",
+    "url": "https://www.kaggle.com/code/umermjd11/dl-art-neural-style-transfer",
+    "summary": "This project applies neural style transfer to blend the content of a target image with the artistic style of a reference image using deep learning techniques. By leveraging pre-trained convolutional neural networks (VGG19) for feature extraction and optimizing the generated image through a combination of content and style costs, the project generates visually compelling images that merge both elem",
+    "tech": [
+      "Kaggle Notebook",
+      "TensorFlow",
+      "Python",
+      "Keras"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "RNN from Scratch - Dinosaur Island",
+    "url": "https://www.kaggle.com/code/umermjd11/rnn-scratch-dinosaurus-island",
+    "summary": "This project involves developing a character-level Recurrent Neural Network (RNN) from scratch to generate unique dinosaur names by training on a dataset of existing names. By learning the patterns and structures of these names, the model aims to produce innovative and safe new names for fictional dinosaurs in a creative setting.",
+    "tech": [
+      "Kaggle Notebook",
+      "Python"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Text generation - Transfer Learning - LSTM based RNN - Shakespeare Sonnet",
+    "url": "https://www.kaggle.com/code/umermjd11/rnn-transfer-learning-shakespeare",
+    "summary": "This project uses LSTM based RNN for character-level text generation to emulate Shakespearean-style poetry. By training on a corpus of Shakespeare's works, the model captures intricate linguistic patterns and dependencies, aiming to produce text that reflects his distinct style and structure.",
+    "tech": [
+      "Kaggle Notebook",
+      "Python",
+      "TensorFlow"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Music Generation - LSTM based RNN",
+    "url": "https://www.kaggle.com/code/umermjd11/rnn-lstm-music-generation",
+    "summary": "This project uses LSTM based RNN for character-level text generation to emulate Shakespearean-style poetry. By training on a corpus of Shakespeare's works, the model captures intricate linguistic patterns and dependencies, aiming to produce text that reflects his distinct style and structure.",
+    "tech": [
+      "Kaggle Notebook",
+      "DL Code",
+      "Python",
+      "TensorFlow"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Word Embeddings - Similarity, Debiasing & Equalization",
+    "url": "https://github.com/umermjd11/DLC5M2A1/blob/master/Operations_on_word_vectors.v2a.end%20portfolio.ipynb",
+    "summary": "This project explores the identification and reduction of gender biases in word embeddings, specifically using GloVe vectors, through techniques like neutralization and equalization. It applies these methods to various words and gendered pairs, demonstrating how debiasing can mitigate implicit biases in natural language processing models.",
+    "tech": [
+      "Code",
+      "Python"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Emojifier: Enhancing Text Expressiveness with Emoji",
+    "url": "https://github.com/umermjd11/DLC5M2A2/blob/master/Emoji.v3a.end.portfolio.ipynb",
+    "summary": "This project focuses on predicting emojis based on the sentiment conveyed in a sentence using word embeddings and LSTM networks. The Emojify-V1 Model uses basic word embeddings for emoji prediction, while the Emojify-V2 Model leverages LSTM networks to better understand word order and context, improving accuracy in predicting emojis even in more complex sentences.",
+    "tech": [
+      "DL Code",
+      "Python",
+      "Keras",
+      "TensorFlow"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Neural Machine Translation with Attention",
+    "url": "https://github.com/umermjd11/DLC5M3A1/blob/master/Neural_machine_translation_with_attention.v4a.end.portfolio.ipynb",
+    "summary": "This project demonstrates the application of an attention-based neural network to perform sequence-to-sequence translation, using the example of date format conversion. Key features include the attention mechanism, which enables the model to selectively focus on relevant input parts for accurate output generation, and the ability to visualize attention weights, offering insights into the model's d",
+    "tech": [
+      "DL Code",
+      "Python",
+      "Keras",
+      "TensorFlow"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Trigger word detection - from voice",
+    "url": "https://www.kaggle.com/code/umermjd11/trigger-word-detection",
+    "summary": "This project focuses on building a trigger word detection system using deep learning, leveraging synthetic data generation and advanced recurrent neural network architecture with GRUs for robust performance. Key features include spectrogram-based audio preprocessing, chime overlay functionality upon trigger word detection, and a customizable system capable of handling diverse audio inputs and nois",
+    "tech": [
+      "Kaggle Notebook",
+      "Python",
+      "TensorFlow",
+      "Keras"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Transformer from Scratch",
+    "url": "https://github.com/umermjd11/DLC5M4A1/blob/master/C5_W4_A1_Transformer_Subclass.v1.portfolio.ipynb",
+    "summary": "This project implements the Transformer architecture from scratch, encompassing positional encodings, scaled dot-product attention, multi-head attention, and the complete Encoder and Decoder. It provides a detailed understanding of the fundamental components that make up the Transformer model.",
+    "tech": [
+      "DL Code",
+      "Python",
+      "Keras",
+      "TensorFlow"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Exploring Positional Encodings in Transformer Architectures",
+    "url": "https://github.com/umermjd11/DLC5M4A2/blob/master/Embedding_plus_Positional_encoding.portfolio.ipynb",
+    "summary": "This project investigates the role of positional encodings in Transformer models by visualizing their relational properties and their impact on semantic word embeddings. Key features include correlation and distance matrix analysis, integration with GloVe embeddings, and the ability to adjust weights to balance semantic meaning with positional context.",
+    "tech": [
+      "DL Code",
+      "nbviewer",
+      "Python",
+      "Keras",
+      "TensorFlow"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Transformer Network Application: Named-Entity Recognition (NER)",
+    "url": "https://www.kaggle.com/code/umermjd11/named-entity-recognition#notebook-container",
+    "summary": "This project leverages Transformer models for Named-Entity Recognition (NER), focusing on preprocessing techniques to optimize model performance on tokenized textual data. Key features include aligning true labels with tokenized inputs and visualizing label distributions to assess prediction consistency, achieving high accuracy and F1-scores across various entity categories.",
+    "tech": [
+      "Kaggle Notebook",
+      "Python",
+      "TensorFlow",
+      "Hugging Face"
+    ]
+  },
+  {
+    "section": "Deep Learning",
+    "title": "Transformer Network Application: Question Answering",
+    "url": "https://www.kaggle.com/code/umermjd11/qa-transformer",
+    "summary": "This project successfully implemented and compared Transformer-based models for extractive Question Answering using Hugging Face Transformers, TensorFlow, and PyTorch, demonstrating effective fine-tuning, preprocessing, and evaluation techniques. It showcased the strengths of each framework and provided insights into applying advanced models for accurate and efficient natural language understandin",
+    "tech": [
+      "Kaggle Notebook",
+      "Python",
+      "TensorFlow",
+      "Pytorch",
+      "Hugging Face"
+    ]
+  },
+  {
+    "section": "Machine Learning",
+    "title": "SpaceX Falcon 9 ML Project",
+    "url": "https://www.kaggle.com/code/umermjd11/spacex-falcon9",
+    "summary": "This notebook details an ML project focusing on SpaceX Falcon 9 launches that encompasses:",
+    "tech": [
+      "Kaggle Notebook",
+      "Dash-App",
+      "Python",
+      "scikit-learn",
+      "Plotly"
+    ]
+  },
+  {
+    "section": "Exploratory Data Analysis",
+    "title": "Tesla and GameStop Stock/Revenue Data and Dashboard",
+    "url": "https://www.kaggle.com/code/umermjd11/stock-revenue-data-and-dashboard",
+    "summary": "This notebook details an exploratory data analysis on historical stock data focusing on Tesla and GameStop Stock/Revenue Data that encompasses:",
+    "tech": [
+      "Kaggle Notebook"
+    ]
+  },
+  {
+    "section": "Exploratory Data Analysis",
+    "title": "Socioeconomic Indicators in Chicago (2008-2012)",
+    "url": "https://www.kaggle.com/code/umermjd11/eda-chicago-socioecnomics-1",
+    "summary": "This notebook presents a comprehensive exploratory data analysis (EDA) of socioeconomic indicators in Chicago from 2008 to 2012. Through a combination of visualizations and statistical summaries, this notebook aims to uncover trends and insights related to Chicago's socioeconomic landscape during the specified period. The analysis includes:",
+    "tech": [
+      "Kaggle Notebook"
+    ]
+  },
+  {
+    "section": "Exploratory Data Analysis",
+    "title": "Ecommerce Best Selling Category Analysis",
+    "url": "https://www.kaggle.com/umermjd11/ecommerce-best-selling-category",
+    "summary": "This notebook provides a detailed analysis of Pakistan's Largest E-Commerce Dataset that encompasses:",
+    "tech": [
+      "Kaggle Notebook",
+      "Kaggle Dataset"
+    ]
+  },
+  {
+    "section": "Exploratory Data Analysis",
+    "title": "Pakistan-PHD Country Directory (PCD) - EDA",
+    "url": "https://www.kaggle.com/umermjd11/eda-pcd",
+    "summary": "This notebook focuses on exploratory data analysis (EDA) of the Pakistan-PHD country directory (PCD), offering:",
+    "tech": [
+      "Kaggle Notebook",
+      "Kaggle Dataset"
+    ]
+  },
+  {
+    "section": "Dashboard & Visualization Projects",
+    "title": "Sales and Service Analysis Report for SwiftAuto Traders - Looker Dashboard Project",
+    "url": "https://lookerstudio.google.com/reporting/c2f1b72f-b14a-431f-a57e-07f6fc78970d",
+    "summary": "This Looker report captures the detailed analysis and visualizations for both the Sales and Service dashboards, allowing for a comprehensive view of the performance metrics at SwiftAuto Traders.",
+    "tech": [
+      "Looker Report"
+    ]
+  },
+  {
+    "section": "Dashboard & Visualization Projects",
+    "title": "Products and Sales Analysis Report for Customer Loyality Program - Looker Dashboard Project",
+    "url": "https://lookerstudio.google.com/reporting/67fb7926-d78a-40d4-9d30-ee42b3945d6e",
+    "summary": "#### KPI Metrics - Total Revenue: $X.XX million - Total Quantity Sold: Y units",
+    "tech": [
+      "Looker Report"
+    ]
+  },
+  {
+    "section": "Dashboard & Visualization Projects",
+    "title": "FL-Incentivizer",
+    "url": "https://ieeexplore.ieee.org/document/10012365",
+    "summary": "Created ERC20 and ERC721 based tokens to incentivize local models training and global model trading respectively.",
+    "tech": [
+      "FL-Incentivizer",
+      "Smart Contract Code",
+      "FLNFTC: Sepolia Ether Scan",
+      "FLTPC: Sepolia Ether Scan",
+      "FLTC: Sepolia Ether Scan",
+      "ERC20",
+      "ERC721",
+      "Hardhat",
+      "ethers.js"
+    ]
+  },
+  {
+    "section": "Dashboard & Visualization Projects",
+    "title": "Whitelist-Dapp",
+    "url": "https://dappwhitelist-umermjd11.vercel.app/",
+    "summary": "This DApp whitelists up to 10 addresses for the presale of NFTs.",
+    "tech": [
+      "Vercel-Dapp",
+      "hardhat Code",
+      "DApp Code",
+      "Sepolia Ether Scan",
+      "React.js",
+      "Next.js",
+      "ethers.js",
+      "Web3Modal"
+    ]
+  },
+  {
+    "section": "Dashboard & Visualization Projects",
+    "title": "NFT Collection",
+    "url": "https://nftcollectionlw3io.vercel.app/",
+    "summary": "This DApp mints up to 20 NFTs. It allows only whitelisted addresses from the Whitelist-DApp to mint NFTs during the presale period. After the presale ends, anyone can mint publicly.",
+    "tech": [
+      "Vercel-Dapp",
+      "hardhat Code",
+      "DApp Code",
+      "Sepolia Ether Scan",
+      "React.js",
+      "Next.js",
+      "ethers.js",
+      "Web3Modal"
+    ]
+  },
+  {
+    "section": "Dashboard & Visualization Projects",
+    "title": "Basic DApp",
+    "url": "https://learnweb3fresh-dapp.vercel.app/",
+    "summary": "This DApp allows users to set their mood in a smart contract.",
+    "tech": [
+      "Vercel-DApp",
+      "DApp Code",
+      "Sepolia Ether Scan",
+      "ethers.js"
+    ]
+  },
+  {
+    "section": "Dashboard & Visualization Projects",
+    "title": "ERC20 Based Cryptocurrency",
+    "url": "https://github.com/umermjd11/learnweb3freshERC20",
+    "summary": "This project involves creating a fungible token following the ERC-20 standard as a custom cryptocurrency.",
+    "tech": [
+      "Smart Contract Code",
+      "Sepolia Ether Scan",
+      "ERC20",
+      "Remix IDE",
+      "MetaMask"
+    ]
+  },
+  {
+    "section": "Dashboard & Visualization Projects",
+    "title": "Basic NFT Contract",
+    "url": "https://github.com/umermjd11/learnweb3freshNFTtutorial",
+    "summary": "This project focuses on building a basic NFT (Non-Fungible Token) contract on the Ethereum network using Hardhat and OpenZeppelin Contracts.",
+    "tech": [
+      "Smart Contract Code",
+      "Sepolia Ether Scan",
+      "ERC721",
+      "hardhat"
+    ]
+  }
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "group": "Blockchain",
+    "skills": [
+      "Remix",
+      "Ethereum",
+      "Ethereum-Testnets",
+      "Ethereum-Programming",
+      "Web3.py",
+      "Web3.js",
+      "ethers.js",
+      "Truffle",
+      "Ganache",
+      "Solidity",
+      "Smart-Contracts",
+      "Python",
+      "TypeScript",
+      "hardhat",
+      "brownie",
+      "surya",
+      "ERC20",
+      "ERC721",
+      "openzeppelin-solidity",
+      "IPFS"
+    ]
+  },
+  {
+    "group": "Data Science",
+    "skills": [
+      "Plotly",
+      "Dash",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Kaggle",
+      "Python",
+      "R",
+      "HAgrid",
+      "Google Looker",
+      "IBM Congos"
+    ]
+  },
+  {
+    "group": "Artificial Intelligence",
+    "skills": [
+      "Pytorch",
+      "Tensorflow",
+      "Python",
+      "keras",
+      "scikit-learn",
+      "HAgrid"
+    ]
+  },
+  {
+    "group": "Private and Secure AI",
+    "skills": [
+      "PySyft",
+      "Tenseal",
+      "Tensorflow Federated",
+      "Duet"
+    ]
+  },
+  {
+    "group": "Programming",
+    "skills": [
+      "Python",
+      "pip",
+      "TypeScript",
+      "R",
+      "npm",
+      "NodeJS",
+      "Javascript",
+      "jQuery",
+      "PHP",
+      "C",
+      "C++",
+      "Julia",
+      "MatLAB",
+      "Solidity",
+      "SQL",
+      "Ajax",
+      "Git",
+      "Mocha",
+      "Chai",
+      "React",
+      "Java",
+      "MySQL",
+      "SQLite",
+      "phpMyAdmin",
+      "Gemini AI",
+      "chatGPT",
+      "Claude",
+      "Bing Copilot",
+      "Meta AI",
+      "Bing Image Creator",
+      "Leonardo AI"
+    ]
+  },
+  {
+    "group": "Other Skills",
+    "skills": [
+      "Beautiful Soup",
+      "HTML",
+      "CSS",
+      "Markdown",
+      "Selenium",
+      "Linux",
+      "Bash",
+      "GitHub",
+      "JSON",
+      "OneNote",
+      "Latex",
+      "Bootstrap",
+      "Microsoft Exel",
+      "Microsoft Word",
+      "Microsoft Powerpoint"
+    ]
+  },
+  {
+    "group": "Familiar IDEs and text Editors",
+    "skills": [
+      "PyCharm",
+      "CLion",
+      "PhpStorm",
+      "Jupyter Notebooks",
+      "Jupyter Lab",
+      "Sublime Text",
+      "Notepad++",
+      "Google Colab"
+    ]
+  },
+  {
+    "group": "Familiar OS",
+    "skills": [
+      "Ubuntu",
+      "Kali Linux"
+    ]
+  }
+]

@@ -1,0 +1,478 @@
+[
+  {
+    "title": "DAO-FL: Enabling Decentralized Input and Output Verification in Federated Learning with Decentralized Autonomous Organizations",
+    "authors": "Umer Majeed, Sheikh Salman Hassan, Zhu Han, and Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "TechRxiv. Preprint, Dec 2023",
+    "year": 2023,
+    "doi": "",
+    "category": "journal",
+    "links": {
+      "article": "https://doi.org/10.36227/techrxiv.24546502.v2",
+      "pdf": "/files/DAOFL-TechRxiv.pdf",
+      "code": "https://github.com/umermajeedkhu/DAOFLcode"
+    },
+    "tech": [
+      "Pytorch",
+      "Solidity",
+      "IPFS",
+      "ERC20",
+      "ERC721",
+      "openzeppelin-solidity",
+      "hardhat",
+      "surya"
+    ]
+  },
+  {
+    "title": "FL-Incentivizer: FL-NFT and FL-Tokens for Federated Learning Model Trading and Training",
+    "authors": "Umer Majeed, L. U. Khan, Sheikh Salman Hassan, Zhu Han, and Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "IEEE Access, Jan 2023",
+    "year": 2023,
+    "doi": "",
+    "category": "journal",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/10012365",
+      "pdf": "/files/FLIncentivizer.pdf",
+      "code": "https://github.com/umermajeedkhu/FL-Incentivizer"
+    },
+    "tech": [
+      "Solidity",
+      "IPFS",
+      "ERC20",
+      "ERC721",
+      "openzeppelin-solidity",
+      "hardhat",
+      "Pytorch"
+    ]
+  },
+  {
+    "title": "FedMarket: A Cryptocurrency Driven Marketplace for Mobile Federated Learning Services",
+    "authors": "Abdullah Yousafzai, Latif U Khan, Umer Majeed, Owais Hakeem, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "IEEE Access, Aug 2022",
+    "year": 2022,
+    "doi": "10.1109/ACCESS.2022.3199369",
+    "category": "journal",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/9858143/",
+      "pdf": "/files/FedMarket.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "ST-BFL: A Structured Transparency empowered cross-silo Federated Learning on the Blockchain framework",
+    "authors": "Umer Majeed, L. U. Khan, Abdullah Yousafzai, Zhu Han, Bang Ju Park and Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "IEEE Access, Nov 2021",
+    "year": 2021,
+    "doi": "10.1109/ACCESS.2021.3128622",
+    "category": "journal",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/9617624/",
+      "pdf": "/files/STBFL.pdf"
+    },
+    "tech": [
+      "Solidity",
+      "IPFS",
+      "Truffle",
+      "Ganache",
+      "Tenseal",
+      "Pytorch"
+    ]
+  },
+  {
+    "title": "Blockchain for IoT-based Smart Cities: Recent Advances, Requirements, and Future",
+    "authors": "Umer Majeed, Latif U. Khan, Ibrar Yaqoob, SM Ahsan Kazmi, Khaled Salah, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "Journal of Network and Computer Application, Vol. 181, pp.1-22, May 2021",
+    "year": 2021,
+    "doi": "10.1016/j.jnca.2021.103007",
+    "category": "journal",
+    "links": {
+      "article": "https://www.sciencedirect.com/science/article/pii/S1084804521000345",
+      "pdf": "/files/umerjnca2021.pdf"
+    },
+    "tech": [
+      "Bitcoin",
+      "Ethereum",
+      "IPFS",
+      "Solidity",
+      "IOTA"
+    ]
+  },
+  {
+    "title": "Denoising-Enabled Semantic Communication for Robust Earth Observation in 6G Satellite Networks: A Swin Transformer Approach",
+    "authors": "Sheikh Salman Hassan, Loc X. Nguyen, Umer Majeed, Zhu Han, Choong Seon Hong, and Tharmalingam Ratnarajah",
+    "firstAuthor": false,
+    "venue": "2026 IEEE Wireless Communications and Networking Conference (WCNC), 13-16 April 2026, Kuala Lumpur, Malaysia",
+    "year": 2026,
+    "doi": "10.1109/WCNC65185.2026.11555647",
+    "category": "conference",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/11555647",
+      "pdf": "/files/salmanwcnc2026.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "SFL-LEO: Secure Federated Learning Computation Based on LEO Satellites for 6G Non-Terrestrial Networks",
+    "authors": "Sheikh Salman Hassan, Umer Majeed, Zhu Han, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "IEEE/IFIP Network Operations and Management Symposium (NOMS 2023), 08-12 May 2023, Miami, FL, USA",
+    "year": 2023,
+    "doi": "10.1109/NOMS56928.2023.10154226",
+    "category": "conference",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/abstract/document/10154226",
+      "pdf": "/files/salmannoms2023.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Cross-Silo Model-Based Secure Federated Transfer Learning for Flow-Based Traffic Classification",
+    "authors": "Umer Majeed, Sheikh Salman Hassan, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "International Conference on Information Networking (ICOIN 2021), Jan 13 - 16, 2021, Jeju Island, Korea (South)",
+    "year": 2021,
+    "doi": "10.1109/ICOIN50884.2021.9333905",
+    "category": "conference",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/9333905/",
+      "pdf": "/files/umericoin2021.pdf",
+      "code": "https://github.com/umermjd11/icoin2021simulation-git"
+    },
+    "tech": [
+      "Tensorflow",
+      "Tensorflow Federated",
+      "keras",
+      "scikit-learn"
+    ]
+  },
+  {
+    "title": "Reliable Integrated Space-Oceanic Network Profit Maximization by Bender Decomposition Approach",
+    "authors": "Sheikh Salman Hassan, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "International Conference on Information Networking (ICOIN 2021), Jan 13 - 16, 2021, Jeju Island, Korea (South)",
+    "year": 2021,
+    "doi": "10.1109/ICOIN50884.2021.9333882",
+    "category": "conference",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/9333882/",
+      "pdf": "/files/salmanicoin2021.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Cross-Silo Horizontal Federated Learning for Flow-based Time-related-Features Oriented Traffic Classification",
+    "authors": "Umer Majeed, Latif U. Khan, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "21st Asia-Pacific Network Operations and Management Symposium (APNOMS 2020), September 22 - 25, 2020, Daegu, Korea (South)",
+    "year": 2020,
+    "doi": "10.23919/APNOMS50412.2020.9236971",
+    "category": "conference",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/9236971/",
+      "pdf": "/files/umerAPNOMS2020.pdf",
+      "code": "https://github.com/umermjd11/APNOMS2020simulation-git"
+    },
+    "tech": [
+      "Tensorflow",
+      "Tensorflow Federated",
+      "keras",
+      "scikit-learn"
+    ]
+  },
+  {
+    "title": "Federated Learning for Cellular Networks: Joint User Association and Resource Allocation",
+    "authors": "Latif U. Khan, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "21st Asia-Pacific Network Operations and Management Symposium (APNOMS 2020), September 22 - 25, 2020, Daegu, Korea (South)",
+    "year": 2020,
+    "doi": "10.23919/APNOMS50412.2020.9237045",
+    "category": "conference",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/9237045/",
+      "pdf": "/files/latifkhanICOIN2021.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "FLchain: Federated Learning via MEC-enabled Blockchain Network",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "20th Asia-Pacific Network Operations and Management Symposium (APNOMS 2019), September 18 - 20, 2019, Matsue, Japan",
+    "year": 2019,
+    "doi": "10.23919/APNOMS.2019.8892848",
+    "category": "conference",
+    "links": {
+      "article": "https://ieeexplore.ieee.org/document/8892848/",
+      "pdf": "/files/FLchain2019.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Mining Pool Selection Strategy in Blockchain Networks: A Probabilistic Approach)",
+    "authors": "Umer Majeed, Kitae Kim, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "KIISE Transactions on Computing Practices, Vol. 26, No. 6, pp. 280-285, June 2020",
+    "year": 2020,
+    "doi": "10.5626/KTCP.2020.26.6.280",
+    "category": "korean_journal",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09353156",
+      "pdf": "/files/umerktcp2020.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Energy Efficient UAVs and Internet of Everything Networks Deployment via Genetic Algorithm",
+    "authors": "Sheikh Salman Hassan, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "2022년 한국컴퓨터종합학술대회(KCC 2022), 2022.06",
+    "year": 2022,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11113273",
+      "pdf": "/files/salmankcc2022.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Multi-dimensional knapsack problem for Resource Allocation to UEs through UAV",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2021년 한국소프트웨어종합학술대회(KSC 2021), 2021.12.21~23",
+    "year": 2021,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11035674",
+      "pdf": "/files/umerksc2021.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "LS-NRO: LEO-Satellite Network Resources Optimization for Future 6G Communication Systems",
+    "authors": "Sheikh Salman Hassan, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "2021년 한국소프트웨어종합학술대회(KSC 2021), 2021.12.21~23",
+    "year": 2021,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11035897",
+      "pdf": "/files/salmanksc2021.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Vanilla Split Learning for Transportation Mode Detection using Diverse Smartphone Sensors",
+    "authors": "Umer Majeed, Sheikh Salman Hassan, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2021년 한국컴퓨터종합학술대회(KCC 2021), 2021.06.23",
+    "year": 2021,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10583103",
+      "pdf": "/files/umer_kcc_2021.pdf",
+      "code": "https://github.com/umermjd11/kcc2021simulation-git"
+    },
+    "tech": [
+      "Pytorch"
+    ]
+  },
+  {
+    "title": "On-Demand Unmanned Aerial Vehicle Deployment and Profit Maximization for Internet of Maritime Things Networks",
+    "authors": "Sheikh Salman Hassan, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "2021년 한국컴퓨터종합학술대회(KCC 2021), 2021.06.23",
+    "year": 2021,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10582862",
+      "pdf": "/files/salman_kcc_2021.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "A Transfer Learning Approach for Rapid Classification of Networks Traffic",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2020년 한국소프트웨어종합학술대회(KSC 2020), 2020.12.21~23",
+    "year": 2020,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10529740",
+      "pdf": "/files/umer_ksc_2020.pdf",
+      "code": "https://github.com/umermjd11/KSC2020simulation-git"
+    },
+    "tech": [
+      "Tensorflow",
+      "keras",
+      "scikit-learn"
+    ]
+  },
+  {
+    "title": "Blockchain-assisted Ensemble Federated Learning for Automatic Modulation Classification in Wireless Networks",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2020년 한국컴퓨터종합학술대회(KCC 2020), 2020.07.02~04",
+    "year": 2020,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09874570",
+      "pdf": "/files/umerkcc2020.pdf",
+      "code": "https://github.com/umermjd11/kcc2020simulation-git"
+    },
+    "tech": [
+      "Tensorflow",
+      "keras",
+      "scikit-learn"
+    ]
+  },
+  {
+    "title": "A Resource Optimization Framework for Federated Learning Over Wireless Networks",
+    "authors": "Latif Ullah Khan, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "2020년 통신망운용관리학술대회(KNOM 2020), 2020.05.15",
+    "year": 2020,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "pdf": "/files/latifknom2020.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "EFLChain: Ensemble Learning via Federated Learning over Blockchain network: a framework",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2019년 한국소프트웨어종합학술대회(KSC 2019), 2019.12.18~12.20",
+    "year": 2019,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09301750",
+      "pdf": "/files/umerksc2019.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Probabilistic Approach towards Mining Pool Selection in Blockchain Networks",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2019년 한국컴퓨터종합학술대회(KCC 2019), 2019.6.26~6.28",
+    "year": 2019,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763459",
+      "pdf": "/files/umerkcc2019.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "An Information Fusion based Framework for Social Big Data",
+    "authors": "Ibrar Yaqoob, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "2019년 한국컴퓨터종합학술대회(KCC 2019), 2019.6.26~6.28",
+    "year": 2019,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763505",
+      "pdf": "/files/ibrarkcc2019.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "A Hierarchical Caching Framework for 5G Cellular Networks",
+    "authors": "Latif U. Khan, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "2019년 한국컴퓨터종합학술대회(KCC 2019), 2019.6.26~6.28",
+    "year": 2019,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE08763496",
+      "pdf": "/files/latifkcc2019.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Blockchain Driven Knowledge Acquisition Systems: A General Framework",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2018년 한국컴퓨터종합학술대회(KSC 2018), 2018.12.19~12.21",
+    "year": 2018,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07613819",
+      "pdf": "/files/umerksc2018.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Towards Real-Time Analytics for Mobile Big Data using the Edge Computing",
+    "authors": "Ibrar Yaqoob, Umer Majeed, Choong Seon Hong",
+    "firstAuthor": false,
+    "venue": "2018년 한국컴퓨터종합학술대회(KCC 2018), 2018.6.20~6.22",
+    "year": 2018,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07503000",
+      "pdf": "/files/ibrarkcc2018.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "On the Proof-of-Work Puzzle Hardness in Bitcoin Blockchain",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2018년 한국컴퓨터종합학술대회(KCC 2018), 2018.6.20~6.22",
+    "year": 2018,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07503345",
+      "pdf": "/files/umerkcc2018.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Markov Chain based Analytics of Requests Caching at Network Edge",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2017 한국소프트웨어종합학술대회(KSC 2017), 2017.12.20.~12.22",
+    "year": 2017,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322144",
+      "pdf": "/files/umerksc2017.pdf"
+    },
+    "tech": []
+  },
+  {
+    "title": "Smart Patient Monitoring over a M2M Framework",
+    "authors": "Umer Majeed, Choong Seon Hong",
+    "firstAuthor": true,
+    "venue": "2017년 한국컴퓨터종합학술대회(KCC 2017), 2017.06.18.~06.20",
+    "year": 2017,
+    "doi": "",
+    "category": "korean_conference",
+    "links": {
+      "article": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07207260",
+      "pdf": "/files/umerkcc2017.pdf"
+    },
+    "tech": []
+  }
+]

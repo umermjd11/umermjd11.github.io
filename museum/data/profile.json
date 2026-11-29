@@ -1,0 +1,28 @@
+{
+  "name": "Umer Majeed",
+  "title": "AI Engineer · Data Scientist · Full-Stack Web3 Developer",
+  "roles": [
+    "CTO, InfiniteZero Foundation",
+    "CTO, Balkeum Labs",
+    "Ph.D. Computer Science & Engineering, Kyung Hee University"
+  ],
+  "location": "Islamabad, Pakistan",
+  "avatar": "/images/umer.jpg",
+  "bio": [
+    "Umer Majeed is an experienced AI Engineer, Data Scientist, and Full-Stack Web3 Developer, currently serving as Chief Technology Officer (CTO) of the InfiniteZero Foundation and Balkeum Labs. He completed his Ph.D. in Computer Science & Engineering at Kyung Hee University (KHU), South Korea, in August 2025. He holds a BS degree in Electrical Engineering from the National University of Sciences & Technology (NUST), Pakistan.",
+    "Umer specializes in generative AI and LLM engineering — including transformer fine-tuning (PEFT, LoRA, RLHF, DPO), retrieval-augmented generation (RAG), and agentic applications with LangChain and Hugging Face — backed by the IBM AI Engineering and IBM Generative AI Engineering Professional Certificates (2026). He is proficient in Python, R, SQL, JavaScript, and Solidity, with deep expertise in privacy-preserving computation, federated learning, and blockchain technologies. His work spans building predictive models and machine learning pipelines with PyTorch, TensorFlow, and scikit-learn; implementing smart contracts, DAOs, and ERC standards on EVM-compatible chains; and shipping full-stack products with React front-ends and FastAPI back-ends, supported by interactive dashboards in Plotly and Dash.",
+    "As a published researcher with 900+ citations, Umer leads the design and development of the Decentralized Intelligence Network (DIN), a blockchain-coordinated federated learning protocol, and has secured over $45,000 USD in grants through technical leadership and proposal development. He is committed to advancing the convergence of AI, data science, and Web3 — building intelligent systems that are private, decentralized, and trustworthy by design."
+  ],
+  "links": {
+    "scholar": "https://scholar.google.com/citations?user=LrsLEJgAAAAJ&hl=en",
+    "orcid": "https://orcid.org/0000-0002-5908-3889",
+    "researchgate": "https://www.researchgate.net/profile/Umer-Majeed",
+    "github": "https://github.com/umermajeedkhu",
+    "githubPersonal": "https://github.com/umermjd11",
+    "linkedin": "https://www.linkedin.com/in/umermjd11",
+    "twitter": "https://x.com/umermjd11",
+    "email": "mailto:umermjd11@gmail.com",
+    "classic": "/",
+    "cv": "/cv/"
+  }
+}

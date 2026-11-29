@@ -1,0 +1,750 @@
+[
+  {
+    "area": "Artificial Intelligence",
+    "title": "IBM Generative AI Engineering Professional Certificate",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Aug. 2025 – May 2026",
+    "pdf": "/files/CourseraPGKJUGYNM82U.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/specialization/PGKJUGYNM82U",
+    "courses": [
+      {
+        "title": "Introduction to Artificial Intelligence (AI)",
+        "url": "https://www.coursera.org/learn/introduction-to-ai",
+        "status": "completed",
+        "pdf": "/files/CourseraJZN6376CFF4A.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/JZN6376CFF4A"
+      },
+      {
+        "title": "Generative AI: Introduction and Applications",
+        "url": "https://www.coursera.org/account/accomplishments/verify/X0K5AE44ILFF",
+        "status": "completed",
+        "pdf": "/files/CourseraX0K5AE44ILFF.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/X0K5AE44ILFF"
+      },
+      {
+        "title": "Generative AI: Prompt Engineering Basics",
+        "url": "https://www.coursera.org/account/accomplishments/verify/FZPPFNM6SLI0",
+        "status": "completed",
+        "pdf": "/files/CourseraFZPPFNM6SLI0.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/FZPPFNM6SLI0"
+      },
+      {
+        "title": "Developing AI Applications with Python and Flask",
+        "url": "https://www.coursera.org/account/accomplishments/verify/X614CKY6RFIZ",
+        "status": "completed",
+        "pdf": "/files/CourseraX614CKY6RFIZ.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/X614CKY6RFIZ"
+      },
+      {
+        "title": "Building Generative AI-Powered Applications with Python",
+        "url": "https://www.coursera.org/account/accomplishments/verify/A00SUNILHED0",
+        "status": "completed",
+        "pdf": "/files/CourseraA00SUNILHED0.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/A00SUNILHED0"
+      },
+      {
+        "title": "Develop Generative AI Applications: Get Started",
+        "url": "https://www.coursera.org/account/accomplishments/verify/E6C57SEHXSAA",
+        "status": "completed",
+        "pdf": "/files/CourseraE6C57SEHXSAA.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/E6C57SEHXSAA"
+      },
+      {
+        "title": "Build RAG Applications: Get Started",
+        "url": "https://www.coursera.org/account/accomplishments/verify/FQY0JYPY9CHH",
+        "status": "completed",
+        "pdf": "/files/CourseraFQY0JYPY9CHH.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/FQY0JYPY9CHH"
+      }
+    ]
+  },
+  {
+    "area": "Artificial Intelligence",
+    "title": "Generative AI Engineering with LLMs Specialization",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Aug. 2025 – Apr. 2026",
+    "pdf": "/files/Coursera5SDJQ92GU5P6.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/specialization/5SDJQ92GU5P6",
+    "courses": [
+      {
+        "title": "Generative AI and LLMs: Architecture and Data Preparation",
+        "url": "https://www.coursera.org/account/accomplishments/verify/2Y8VHM04X558",
+        "status": "completed",
+        "pdf": "/files/Coursera2Y8VHM04X558.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/2Y8VHM04X558"
+      },
+      {
+        "title": "Gen AI Foundational Models for NLP & Language Understanding",
+        "url": "https://www.coursera.org/account/accomplishments/verify/YYLCAGE38N7V",
+        "status": "completed",
+        "pdf": "/files/CourseraYYLCAGE38N7V.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/YYLCAGE38N7V"
+      },
+      {
+        "title": "Generative AI Language Modeling with Transformers",
+        "url": "https://www.coursera.org/account/accomplishments/verify/0I89LML1WGWP",
+        "status": "completed",
+        "pdf": "/files/Coursera0I89LML1WGWP.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/0I89LML1WGWP"
+      },
+      {
+        "title": "Generative AI Engineering and Fine-Tuning Transformers",
+        "url": "https://www.coursera.org/account/accomplishments/verify/X3Y6QTE2NKQZ",
+        "status": "completed",
+        "pdf": "/files/CourseraX3Y6QTE2NKQZ.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/X3Y6QTE2NKQZ"
+      },
+      {
+        "title": "Generative AI Advanced Fine-Tuning for LLMs",
+        "url": "https://www.coursera.org/account/accomplishments/verify/VMTCH7Y3OP3O",
+        "status": "completed",
+        "pdf": "/files/CourseraVMTCH7Y3OP3O.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/VMTCH7Y3OP3O"
+      },
+      {
+        "title": "Fundamentals of AI Agents Using RAG and LangChain",
+        "url": "https://www.coursera.org/account/accomplishments/verify/A4PDBOE0XZMC",
+        "status": "completed",
+        "pdf": "/files/CourseraA4PDBOE0XZMC.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/A4PDBOE0XZMC"
+      },
+      {
+        "title": "Project: Generative AI Applications with RAG and LangChain",
+        "url": "https://www.coursera.org/account/accomplishments/verify/K7DAY7ZZ2QRE",
+        "status": "completed",
+        "pdf": "/files/CourseraK7DAY7ZZ2QRE.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/K7DAY7ZZ2QRE"
+      }
+    ]
+  },
+  {
+    "area": "Artificial Intelligence",
+    "title": "IBM AI Engineering Professional Certificate",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Aug. 2025 – July 2026",
+    "pdf": "/files/CourseraXHNJCBYHUHMC.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/specialization/XHNJCBYHUHMC",
+    "courses": [
+      {
+        "title": "Machine Learning with Python",
+        "url": "https://www.coursera.org/learn/machine-learning-with-python",
+        "status": "completed",
+        "pdf": "/files/CourseraYRGRS52Z9DXT.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/YRGRS52Z9DXT"
+      },
+      {
+        "title": "Introduction to Deep Learning & Neural Networks with Keras",
+        "url": "https://www.coursera.org/account/accomplishments/verify/OGKUR7018NYI",
+        "status": "completed",
+        "pdf": "/files/CourseraOGKUR7018NYI.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/OGKUR7018NYI"
+      },
+      {
+        "title": "Deep Learning with Keras and Tensorflow",
+        "url": "https://www.coursera.org/account/accomplishments/verify/ZZUNGCN3NBWI",
+        "status": "completed",
+        "pdf": "/files/CourseraZZUNGCN3NBWI.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/ZZUNGCN3NBWI"
+      },
+      {
+        "title": "Introduction to Neural Networks and PyTorch",
+        "url": "https://www.coursera.org/account/accomplishments/verify/6WLJGFV052NJ",
+        "status": "completed",
+        "pdf": "/files/Coursera6WLJGFV052NJ.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/6WLJGFV052NJ"
+      },
+      {
+        "title": "Deep Learning with PyTorch",
+        "url": "https://www.coursera.org/account/accomplishments/verify/Y7LLR78DUV21",
+        "status": "completed",
+        "pdf": "/files/CourseraY7LLR78DUV21.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/Y7LLR78DUV21"
+      },
+      {
+        "title": "AI Capstone Project with Deep Learning",
+        "url": "https://www.coursera.org/account/accomplishments/verify/NL4YFJSUM7X1",
+        "status": "completed",
+        "pdf": "/files/CourseraNL4YFJSUM7X1.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/NL4YFJSUM7X1"
+      }
+    ]
+  },
+  {
+    "area": "Artificial Intelligence",
+    "title": "Deep Learning Specialization",
+    "issuer": "Coursera",
+    "status": "listed",
+    "dates": "",
+    "pdf": "",
+    "verify": "",
+    "courses": [
+      {
+        "title": "Neural Networks and Deep Learning",
+        "url": "https://www.coursera.org/learn/neural-networks-deep-learning",
+        "status": "completed",
+        "pdf": "/files/Coursera9KPTZJVMA78D.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/9KPTZJVMA78D"
+      },
+      {
+        "title": "Improving Deep Neural Networks",
+        "url": "https://www.coursera.org/learn/deep-neural-network",
+        "status": "completed",
+        "pdf": "/files/CourseraPVM5NYPM4XG8.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/PVM5NYPM4XG8"
+      },
+      {
+        "title": "Structuring Machine Learning Projects",
+        "url": "https://www.coursera.org/learn/machine-learning-projects",
+        "status": "completed",
+        "pdf": "/files/CourseraCDFMXLAVWQF3.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/CDFMXLAVWQF3"
+      },
+      {
+        "title": "Convolutional Neural Networks",
+        "url": "https://www.coursera.org/learn/convolutional-neural-networks",
+        "status": "completed",
+        "pdf": "/files/Coursera2A3H64JQF6GM.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/2A3H64JQF6GM"
+      },
+      {
+        "title": "Sequence Models",
+        "url": "https://www.coursera.org/learn/nlp-sequence-models",
+        "status": "audited",
+        "pdf": "",
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "area": "Artificial Intelligence",
+    "title": "AI For Everyone",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Dec. 2019",
+    "pdf": "/files/CourseraE9QHLH2A529C.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/verify/E9QHLH2A529C",
+    "courses": [
+      {
+        "title": "AI For Everyone",
+        "url": "https://www.coursera.org/learn/ai-for-everyone",
+        "status": "completed",
+        "pdf": "/files/CourseraE9QHLH2A529C.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/E9QHLH2A529C"
+      }
+    ]
+  },
+  {
+    "area": "Artificial Intelligence",
+    "title": "Fundamentals of Reinforcement Learning",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Dec. 2020",
+    "pdf": "/files/CourseraZGPCDR8EJGTE.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/verify/ZGPCDR8EJGTE",
+    "courses": [
+      {
+        "title": "Fundamentals of Reinforcement Learning",
+        "url": "https://www.coursera.org/learn/fundamentals-of-reinforcement-learning?specialization=reinforcement-learning",
+        "status": "completed",
+        "pdf": "/files/CourseraZGPCDR8EJGTE.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/ZGPCDR8EJGTE"
+      }
+    ]
+  },
+  {
+    "area": "Artificial Intelligence",
+    "title": "Google AI Essentials Specialization",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "June 2025",
+    "pdf": "/files/CourseraDHQIZ9Y7A9DZ.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/specialization/DHQIZ9Y7A9DZ",
+    "courses": [
+      {
+        "title": "Introduction to AI",
+        "url": "https://www.coursera.org/learn/introduction-to-ai-google",
+        "status": "completed",
+        "pdf": "/files/CourseraSH5UIKJ9MNJ6.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/SH5UIKJ9MNJ6"
+      },
+      {
+        "title": "Maximize Productivity With AI Tools",
+        "url": "https://www.coursera.org/learn/maximize-productivity-ai-tools-google",
+        "status": "completed",
+        "pdf": "/files/Coursera3D0BPXPF0JTM.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/3D0BPXPF0JTM"
+      },
+      {
+        "title": "Discover the Art of Prompting",
+        "url": "https://www.coursera.org/learn/discover-art-prompting-google",
+        "status": "completed",
+        "pdf": "/files/CourseraUQT5CXO1KPXX.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/UQT5CXO1KPXX"
+      },
+      {
+        "title": "Use AI Responsibly",
+        "url": "https://www.coursera.org/learn/use-ai-responsibly-google",
+        "status": "completed",
+        "pdf": "/files/CourseraAKUWQKHP7AKM.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/AKUWQKHP7AKM"
+      },
+      {
+        "title": "Stay Ahead of the AI Curve",
+        "url": "https://www.coursera.org/learn/stay-ahead-ai-curve-google",
+        "status": "completed",
+        "pdf": "/files/Coursera6D4CY79P2GAO.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/6D4CY79P2GAO"
+      }
+    ]
+  },
+  {
+    "area": "Blockchain, Smart Contracts and Web3",
+    "title": "Blockchain Specialization",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Feb. 2020",
+    "pdf": "/files/CourseraR7EPJZBHSMGH.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/specialization/R7EPJZBHSMGH",
+    "courses": [
+      {
+        "title": "Blockchain Basics",
+        "url": "https://www.coursera.org/learn/blockchain-basics?specialization=blockchain",
+        "status": "completed",
+        "pdf": "/files/CourseraV7Q3QPWZ9WYB.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/V7Q3QPWZ9WYB"
+      },
+      {
+        "title": "Smart Contracts",
+        "url": "https://www.coursera.org/learn/smarter-contracts?specialization=blockchain",
+        "status": "completed",
+        "pdf": "/files/CourseraKKL6CMMVXWNJ.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/KKL6CMMVXWNJ"
+      },
+      {
+        "title": "Decentralized Applications (Dapps)",
+        "url": "https://www.coursera.org/learn/decentralized-apps-on-blockchain?specialization=blockchain",
+        "status": "completed",
+        "pdf": "/files/CourseraNW8Y7JPSUTYB.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/NW8Y7JPSUTYB"
+      },
+      {
+        "title": "Blockchain Platforms",
+        "url": "https://www.coursera.org/learn/blockchain-platforms?specialization=blockchain",
+        "status": "completed",
+        "pdf": "/files/CourseraNSTHYRJFE82X.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/NSTHYRJFE82X"
+      }
+    ]
+  },
+  {
+    "area": "Blockchain, Smart Contracts and Web3",
+    "title": "IBM Blockchain Foundation for Developers",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Aug. 2018",
+    "pdf": "/files/Coursera6GA4B4BZQFK7.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/verify/6GA4B4BZQFK7",
+    "courses": [
+      {
+        "title": "IBM Blockchain Foundation for Developers",
+        "url": "https://www.coursera.org/learn/ibm-blockchain-essentials-for-developers",
+        "status": "completed",
+        "pdf": "/files/Coursera6GA4B4BZQFK7.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/6GA4B4BZQFK7"
+      }
+    ]
+  },
+  {
+    "area": "Blockchain, Smart Contracts and Web3",
+    "title": "Ethereum Developer Degree",
+    "issuer": "learnweb3.io",
+    "status": "listed",
+    "dates": "",
+    "pdf": "",
+    "verify": "",
+    "courses": [
+      {
+        "title": "Ethereum Developer Degree",
+        "url": "https://learnweb3.io/degrees/ethereum-developer-degree",
+        "status": "listed",
+        "pdf": "",
+        "verify": ""
+      },
+      {
+        "title": "Freshman Graduate",
+        "url": "https://learnweb3.io/degrees/ethereum-developer-degree/freshman/",
+        "status": "completed",
+        "pdf": "",
+        "verify": ""
+      },
+      {
+        "title": "Sophomore Graduate",
+        "url": "https://learnweb3.io/degrees/ethereum-developer-degree/sophomore",
+        "status": "completed",
+        "pdf": "",
+        "verify": ""
+      },
+      {
+        "title": "Junior",
+        "url": "https://learnweb3.io/degrees/ethereum-developer-degree/junior",
+        "status": "in progress",
+        "pdf": "",
+        "verify": ""
+      },
+      {
+        "title": "Senior",
+        "url": "https://learnweb3.io/degrees/ethereum-developer-degree/senior",
+        "status": "in progress",
+        "pdf": "",
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "area": "Blockchain, Smart Contracts and Web3",
+    "title": "Web3 and Blockchain Fundamentals",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Feb. 2024 – May 2026",
+    "pdf": "/files/Coursera6V5AHVWBJPRO.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/verify/6V5AHVWBJPRO",
+    "courses": [
+      {
+        "title": "Web3 and Blockchain Fundamentals",
+        "url": "https://www.coursera.org/learn/web3-blockchain-fundamentals",
+        "status": "completed",
+        "pdf": "/files/Coursera6V5AHVWBJPRO.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/6V5AHVWBJPRO"
+      }
+    ]
+  },
+  {
+    "area": "Blockchain, Smart Contracts and Web3",
+    "title": "Solidity, Blockchain, and Smart Contract Course",
+    "issuer": "Beginner to Expert Python Tutorial",
+    "status": "in progress",
+    "dates": "",
+    "pdf": "",
+    "verify": "",
+    "courses": [
+      {
+        "title": "Solidity, Blockchain, and Smart Contract Course – Beginner to Expert Python Tutorial",
+        "url": "https://www.youtube.com/watch?v=M576WGiDBdQ",
+        "status": "in progress",
+        "pdf": "",
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "area": "Data Science",
+    "title": "Applied Data Science Specialization",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Aug. 2025",
+    "pdf": "/files/CourseraGD63KJXG72WD.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/specialization/GD63KJXG72WD",
+    "courses": []
+  },
+  {
+    "area": "Data Science",
+    "title": "IBM Data Science Professional Certificate",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Apr. 2024 – Aug. 2025",
+    "pdf": "/files/Coursera1LTW6Q0BJG90.pdf",
+    "verify": "https://coursera.org/verify/professional-cert/1LTW6Q0BJG90",
+    "courses": [
+      {
+        "title": "What is Data Science?",
+        "url": "https://www.coursera.org/learn/what-is-datascience",
+        "status": "completed",
+        "pdf": "/files/CourseraSR0Z5BE7974N.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/SR0Z5BE7974N"
+      },
+      {
+        "title": "Tools for Data Science",
+        "url": "https://www.coursera.org/learn/open-source-tools-for-data-science",
+        "status": "completed",
+        "pdf": "/files/CourseraVT5CWZR250I8.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/VT5CWZR250I8"
+      },
+      {
+        "title": "Data Science Methodology",
+        "url": "https://www.coursera.org/learn/data-science-methodology",
+        "status": "completed",
+        "pdf": "/files/CourseraXCSDG7EQMOVP.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/XCSDG7EQMOVP"
+      },
+      {
+        "title": "Python for Data Science, AI & Development",
+        "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+        "status": "completed",
+        "pdf": "/files/Coursera8JOL9DCR2LHS.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/8JOL9DCR2LHS"
+      },
+      {
+        "title": "Python Project for Data Science",
+        "url": "https://www.coursera.org/learn/python-project-for-data-science",
+        "status": "completed",
+        "pdf": "/files/CourseraK0APC9Q0HKTL.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/K0APC9Q0HKTL"
+      },
+      {
+        "title": "Databases and SQL for Data Science with Python",
+        "url": "https://www.coursera.org/learn/sql-data-science",
+        "status": "completed",
+        "pdf": "/files/CourseraEIU9QND2M9QA.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/EIU9QND2M9QA"
+      },
+      {
+        "title": "Data Analysis with Python",
+        "url": "https://www.coursera.org/learn/data-analysis-with-python",
+        "status": "completed",
+        "pdf": "/files/CourseraIC4N2GJ95ROS.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/IC4N2GJ95ROS"
+      },
+      {
+        "title": "Data Visualization with Python",
+        "url": "https://www.coursera.org/learn/python-for-data-visualization",
+        "status": "completed",
+        "pdf": "/files/CourseraOUXVFVLOLEKR.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/OUXVFVLOLEKR"
+      },
+      {
+        "title": "Machine Learning with Python",
+        "url": "https://www.coursera.org/learn/machine-learning-with-python",
+        "status": "completed",
+        "pdf": "/files/CourseraYRGRS52Z9DXT.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/YRGRS52Z9DXT"
+      },
+      {
+        "title": "Applied Data Science Capstone",
+        "url": "https://www.coursera.org/learn/applied-data-science-capstone",
+        "status": "completed",
+        "pdf": "/files/CourseraJEYGII2TPAUQ.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/JEYGII2TPAUQ"
+      },
+      {
+        "title": "Generative AI: Elevate Your Data Science Career",
+        "url": "https://www.coursera.org/learn/generative-ai-elevate-your-data-science-career",
+        "status": "completed",
+        "pdf": "/files/CourseraN4I7E92924JE.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/N4I7E92924JE"
+      },
+      {
+        "title": "Data Scientist Career Guide and Interview Preparation",
+        "url": "https://www.coursera.org/learn/career-guide-and-interview-prep-for-data-science",
+        "status": "completed",
+        "pdf": "/files/CourseraIE3Y63E2VX1U.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/IE3Y63E2VX1U"
+      }
+    ]
+  },
+  {
+    "area": "Data Science",
+    "title": "Capstone: Retrieving, Processing, and Visualizing Data with Python",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Mar. 2020",
+    "pdf": "/files/CourseraAMT258XTJNDV.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/verify/AMT258XTJNDV",
+    "courses": [
+      {
+        "title": "Capstone: Retrieving, Processing, and Visualizing Data with Python",
+        "url": "https://www.coursera.org/learn/python-data-visualization",
+        "status": "completed",
+        "pdf": "/files/CourseraAMT258XTJNDV.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/AMT258XTJNDV"
+      }
+    ]
+  },
+  {
+    "area": "Data Science",
+    "title": "The Data Scientist’s Toolbox",
+    "issuer": "Coursera",
+    "status": "listed",
+    "dates": "",
+    "pdf": "",
+    "verify": "",
+    "courses": [
+      {
+        "title": "The Data Scientist’s Toolbox",
+        "url": "https://www.coursera.org/learn/data-scientists-tools?specialization=jhu-data-science",
+        "status": "listed",
+        "pdf": "",
+        "verify": ""
+      }
+    ]
+  },
+  {
+    "area": "Data Analytics",
+    "title": "IBM Data Analyst Professional Certificate",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Sep. 2024 – Aug. 2025",
+    "pdf": "/files/CourseraOO48G6O3YSMA.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/professional-cert/OO48G6O3YSMA",
+    "courses": [
+      {
+        "title": "Introduction to Data Analytics",
+        "url": "https://www.coursera.org/learn/introduction-to-data-analytics",
+        "status": "completed",
+        "pdf": "/files/CourseraP5NNIBY11W7V.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/P5NNIBY11W7V"
+      },
+      {
+        "title": "Excel Basics for Data Analysis",
+        "url": "https://www.coursera.org/learn/excel-basics-data-analysis-ibm",
+        "status": "completed",
+        "pdf": "/files/Coursera7XEIKKU6TNLD.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/7XEIKKU6TNLD"
+      },
+      {
+        "title": "Data Visualization and Dashboards with Excel and Cognos",
+        "url": "https://www.coursera.org/learn/data-visualization-dashboards-excel-cognos",
+        "status": "completed",
+        "pdf": "/files/CourseraEMR64H1T5KYB.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/EMR64H1T5KYB"
+      },
+      {
+        "title": "Python for Data Science, AI & Development",
+        "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+        "status": "completed",
+        "pdf": "/files/Coursera8JOL9DCR2LHS.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/8JOL9DCR2LHS"
+      },
+      {
+        "title": "Python Project for Data Science",
+        "url": "https://www.coursera.org/learn/python-project-for-data-science",
+        "status": "completed",
+        "pdf": "/files/CourseraK0APC9Q0HKTL.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/K0APC9Q0HKTL"
+      },
+      {
+        "title": "Databases and SQL for Data Science with Python",
+        "url": "https://www.coursera.org/learn/sql-data-science",
+        "status": "completed",
+        "pdf": "/files/CourseraEIU9QND2M9QA.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/EIU9QND2M9QA"
+      },
+      {
+        "title": "Data Analysis with Python",
+        "url": "https://www.coursera.org/learn/data-analysis-with-python",
+        "status": "completed",
+        "pdf": "/files/CourseraIC4N2GJ95ROS.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/IC4N2GJ95ROS"
+      },
+      {
+        "title": "Data Visualization with Python",
+        "url": "https://www.coursera.org/learn/python-for-data-visualization",
+        "status": "completed",
+        "pdf": "/files/CourseraOUXVFVLOLEKR.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/OUXVFVLOLEKR"
+      },
+      {
+        "title": "IBM Data Analyst Capstone Project",
+        "url": "https://www.coursera.org/learn/ibm-data-analyst-capstone-project",
+        "status": "completed",
+        "pdf": "/files/CourseraIS3CDNJMLZVM.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/IS3CDNJMLZVM"
+      },
+      {
+        "title": "Generative AI: Enhance your Data Analytics Career",
+        "url": "https://www.coursera.org/learn/generative-ai-enhance-your-data-analytics-career",
+        "status": "completed",
+        "pdf": "/files/CourseraAAXCH4BVGJ65.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/AAXCH4BVGJ65"
+      },
+      {
+        "title": "Data Analyst Career Guide and Interview Preparation",
+        "url": "https://www.coursera.org/learn/career-guide-and-interview-prep-for-data-analyst",
+        "status": "completed",
+        "pdf": "/files/CourseraUF3R9IE3698C.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/UF3R9IE3698C"
+      }
+    ]
+  },
+  {
+    "area": "Programming",
+    "title": "Mastering REST APIs with FastAPI - Packt",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "May 2026",
+    "pdf": "/files/CourseraDP160TPZG2BQ.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/verify/DP160TPZG2BQ",
+    "courses": [
+      {
+        "title": "Mastering REST APIs with FastAPI",
+        "url": "https://www.coursera.org/learn/packt-mastering-rest-apis-with-fastapi-1xeea",
+        "status": "completed",
+        "pdf": "/files/CourseraDP160TPZG2BQ.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/DP160TPZG2BQ"
+      }
+    ]
+  },
+  {
+    "area": "Programming",
+    "title": "Meta React Specialization",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "Aug. 2025",
+    "pdf": "/files/CourseraZX9J08U5OOGG.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/specialization/ZX9J08U5OOGG",
+    "courses": [
+      {
+        "title": "React Basics",
+        "url": "https://www.coursera.org/learn/react-basics?specialization=meta-react-specialization",
+        "status": "completed",
+        "pdf": "/files/CourseraE8LWTBEY8N31.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/E8LWTBEY8N31"
+      },
+      {
+        "title": "Advanced React",
+        "url": "https://www.coursera.org/learn/advanced-react?specialization=meta-react-specialization",
+        "status": "completed",
+        "pdf": "/files/CourseraGDNNIV3W0CBE.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/certificate/GDNNIV3W0CBE"
+      }
+    ]
+  },
+  {
+    "area": "Other Courses",
+    "title": "Crash Course on Python - Google",
+    "issuer": "Coursera",
+    "status": "completed",
+    "dates": "March 2020",
+    "pdf": "/files/CourseraFEZNE2LWZJC2.pdf",
+    "verify": "https://www.coursera.org/account/accomplishments/verify/FEZNE2LWZJC2",
+    "courses": [
+      {
+        "title": "Crash Course on Python",
+        "url": "https://www.coursera.org/learn/python-crash-course",
+        "status": "completed",
+        "pdf": "/files/CourseraFEZNE2LWZJC2.pdf",
+        "verify": "https://www.coursera.org/account/accomplishments/verify/FEZNE2LWZJC2"
+      }
+    ]
+  },
+  {
+    "area": "Other Courses",
+    "title": "Introduction to C++ - Microsoft",
+    "issuer": "edX",
+    "status": "completed",
+    "dates": "Dec. 2015",
+    "pdf": "/files/EdxCluspluscertificate98da6862474844d5bce734099b094b9b.pdf",
+    "verify": "https://courses.edx.org/certificates/98da6862474844d5bce734099b094b9b",
+    "courses": [
+      {
+        "title": "Introduction to C++",
+        "url": "https://learning.edx.org/course/course-v1:Microsoft+DEV210x+2T2018/home",
+        "status": "completed",
+        "pdf": "/files/EdxCluspluscertificate98da6862474844d5bce734099b094b9b.pdf",
+        "verify": "https://courses.edx.org/certificates/98da6862474844d5bce734099b094b9b"
+      }
+    ]
+  }
+]
