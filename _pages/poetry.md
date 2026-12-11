@@ -5,6 +5,10 @@ permalink: /poetry/
 
 This page shows poetry written by me.
 
+You can also find my poetry on:
+- [YouTube — Tormented Poet (@shayaremuztarib)](https://www.youtube.com/@shayaremuztarib)
+- [Facebook — Shayar-e-Muztarib (@shayaremuztarib)](https://www.facebook.com/shayaremuztarib)
+
 Two - liners
 ===========
 
