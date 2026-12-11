@@ -16,10 +16,15 @@ author_profile: true
 # InfiniteZero Network — DevNet
 
 [![DevNet](https://img.shields.io/badge/GitHub-InfiniteZeroFoundation%2FDevNet-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InfiniteZeroFoundation/DevNet) <br>
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 - Open protocol for training shared AI models on data where it lives using federated learning—participants train locally and share **model updates, not raw data**.
 - Ethereum smart contracts (`foundry/`) coordinate training rounds, scoring, staking, slashing, and rewards; `dincli` provides the CLI for validators, clients, and model owners, alongside reference model services (`cache_model_0/`).
+- **Components & Ecosystem:**
+  - **Docker** (`dincli/docker/`): Containerized `node` and `worker` runtime environments for running network participants and sandboxed tasks.
+  - **Daemon** (`dind` / `modelownerd`): Event-driven background daemon for automating round participation, model-owner workflows, and health monitoring.
+  - **SDK** (`dincli/sdk/`): Shared Python SDK layer extracting Web3, IPFS, wallet, and manifest operations for reuse across `dincli` and `dind` (in active integration).
+  - **Indexer** (The Graph subgraph): Off-chain indexing layer for scalable querying and pagination of model registrations, stake/slash events, tasks, and protocol history (in active integration).
 - DevNet 1.0 is live and experimental on Optimism Sepolia (`main`), with DevNet 2.0 in active development (`develop`).
 
 
