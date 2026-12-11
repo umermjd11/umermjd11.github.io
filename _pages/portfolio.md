@@ -8,8 +8,9 @@ author_profile: true
 
 # GitHub Accounts
 
-[![umermjd11](https://img.shields.io/badge/GitHub%20Account-umermjd11-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umermjd11)  
-[![umermajeedkhu](https://img.shields.io/badge/GitHub%20Account-umermajeedkhu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umermajeedkhu)
+[![umermjd11](https://img.shields.io/badge/umermjd11-Personal%20%26%20Development-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umermjd11)  
+[![umermajeedkhu](https://img.shields.io/badge/umermajeedkhu-Research-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umermajeedkhu)  
+[![umeradl](https://img.shields.io/badge/umeradl-Development-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umeradl)
 
 
 # Data Science
