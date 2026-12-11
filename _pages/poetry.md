@@ -7,8 +7,7 @@ This page shows poetry written by me.
 
 You can also find my poetry on:
 
-[![YouTube — Tormented Poet (@shayaremuztarib)](https://img.shields.io/badge/YouTube-Tormented%20Poet%20(@shayaremuztarib)-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@shayaremuztarib)
-[![Facebook — Shayar-e-Muztarib (@shayaremuztarib)](https://img.shields.io/badge/Facebook-Shayar--e--Muztarib%20(@shayaremuztarib)-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/shayaremuztarib)
+[![YouTube — Tormented Poet (@shayaremuztarib)](https://img.shields.io/badge/YouTube-Tormented%20Poet%20(@shayaremuztarib)-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@shayaremuztarib)&nbsp;&nbsp;[![Facebook — Shayar-e-Muztarib (@shayaremuztarib)](https://img.shields.io/badge/Facebook-Shayar--e--Muztarib%20(@shayaremuztarib)-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/shayaremuztarib)
 
 Two - liners
 ===========
