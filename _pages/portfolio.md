@@ -13,6 +13,21 @@ author_profile: true
 [![umeradl](https://img.shields.io/badge/umeradl-Development-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umeradl)
 
 
+# InfiniteZero Network — DevNet
+
+[![DevNet](https://img.shields.io/badge/GitHub-InfiniteZeroFoundation%2FDevNet-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InfiniteZeroFoundation/DevNet) <br>
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+- Open protocol for training shared AI models on data where it lives using federated learning—participants train locally and share **model updates, not raw data**.
+- Ethereum smart contracts (`foundry/`) coordinate training rounds, scoring, staking, slashing, and rewards; `dincli` provides the CLI for validators, clients, and model owners, alongside reference model services (`cache_model_0/`).
+- DevNet 1.0 is live and experimental on Optimism Sepolia (`main`), with DevNet 2.0 in active development (`develop`).
+
+
+# AIchainVerse & Writing
+
+[![YouTube — AIchainVerse](https://img.shields.io/badge/YouTube-AIchainVerse-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AIchainVerse)&nbsp;&nbsp;[![Instagram — @aichainverse](https://img.shields.io/badge/Instagram-@aichainverse-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aichainverse/)&nbsp;&nbsp;[![LinkedIn — AIChainVerse](https://img.shields.io/badge/LinkedIn-AIChainVerse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/145533038/)&nbsp;&nbsp;[![Facebook — AIchainVerse](https://img.shields.io/badge/Facebook-AIchainVerse-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/aichainverse)&nbsp;&nbsp;[![TikTok — @aichainverse](https://img.shields.io/badge/TikTok-@aichainverse-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@aichainverse)&nbsp;&nbsp;[![Medium — @umermjd11](https://img.shields.io/badge/Medium-@umermjd11-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@umermjd11)
+
+
 # Data Science
 
 ## My Datasets
