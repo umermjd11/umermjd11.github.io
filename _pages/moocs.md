@@ -215,13 +215,13 @@ This program also includes the seven courses of the **Generative AI Engineering 
 
 
 # Private & Secure AI and Data Science
-1. **[Our Privacy Opportunity](https://courses.openmined.org/courses/our-privacy-opportunity/)** by [openmined.org](https://www.openmined.org/) - <span class="completed-cert-awaiting">Completed with certificate awaiting</span> - Mar. 2021  
+1. **[Our Privacy Opportunity](https://courses.openmined.org/courses/our-privacy-opportunity/)** by [openmined.org](https://www.openmined.org/) - <span class="completed-cert-awaiting">Completed (OpenMined does not issue certificates)</span> - Mar. 2021  
    Explore structured transparency, **privacy techniques**, and the **privacy-transparency trade-off**.
    
 2. **[Foundations of Private Computation](https://courses.openmined.org/courses/foundations-of-private-computation)** by [openmined.org](https://www.openmined.org/) - <span class="in-progress">In Progress</span> - Progress 80%  
    Implement **federated learning**, **secure multi-party computation**, **homomorphic encryption**, and **differential privacy**.
    
-3. **[Introduction to Remote Data Science](https://courses.openmined.org/courses/introduction-to-remote-data-science)** by [openmined.org](https://www.openmined.org/) - <span class="completed-cert-awaiting">Completed with certificate awaiting</span> - Feb. 2022  
+3. **[Introduction to Remote Data Science](https://courses.openmined.org/courses/introduction-to-remote-data-science)** by [openmined.org](https://www.openmined.org/) - <span class="completed-cert-awaiting">Completed (OpenMined does not issue certificates)</span> - Feb. 2022  
    Use **remote execution tools**, deploy **Domain Nodes**, and apply **privacy-preserving techniques** for distributed data science.
 
 
