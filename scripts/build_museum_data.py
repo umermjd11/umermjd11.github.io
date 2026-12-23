@@ -72,7 +72,7 @@ def build_profile():
     return {
         "name": h("name"),
         "title": "AI Engineer · Data Scientist · Full-Stack Web3 Developer",
-        "roles": ["CTO, InfiniteZero Foundation", "CTO, Balkeum Labs",
+        "roles": ["CTO, InfiniteZero Foundation", "Research Collaborator (part-time), Balkeum Labs",
                   "Ph.D. Computer Science & Engineering, Kyung Hee University"],
         "location": h("location").rstrip("."),
         "avatar": "/images/" + h("avatar") if h("avatar") else "",
