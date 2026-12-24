@@ -28,6 +28,26 @@ author_profile: true
 - DevNet 1.0 is live and experimental on Optimism Sepolia (`main`), with DevNet 2.0 in active development (`develop`).
 
 
+# din-agent — MCP Server for DIN DevNet
+
+[![din-agent](https://img.shields.io/badge/GitHub-umermjd11%2Fdin--agent-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umermjd11/din-agent) [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](https://github.com/umermjd11/din-agent/blob/master/LICENSE) <br>
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-111827?style=for-the-badge) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+- Open-source (MIT) read-only **Model Context Protocol (MCP) server** giving AI assistants (Claude Code, Desktop, VS Code, Cursor) natural-language access to live DIN DevNet state without handling wallets or private keys.
+- **Safety & reliability:** Subgraph-first queries with wall-clock, chain-head RPC freshness, and deployment-address mismatch guards (preventing stale-indexer hallucinations), falling back to `dincli` via an allow-listed subprocess runner with no shell access (including commit/reveal `k/n` counts via DevNet PR #422).
+- **Tools:** `gi_state`, `gi_participants`, `list_models`, `my_status` (wallet roles/submissions; assigned batches pending DevNet #453), `din_contracts`, and `dincli_version`.
+- **Engineering & deployment scaffolding:** Authenticated stateless **Streamable HTTP** (`/mcp`), non-root Python 3.12 **Docker** image, **Kubernetes** manifests (read-only rootfs, dropped capabilities, TLS Ingress), and SHA-pinned **GitHub Actions CI** (`uv`, Ruff, **52 passing tests**, container build) with a manual GHCR/`kubectl` deploy workflow (scaffolding; not yet cloud-provisioned).
+
+
+# DIN Protocol — v1 Full-Stack Prototype (`DINv1MVC`)
+
+[![DINv1MVC](https://img.shields.io/badge/GitHub-umermjd11%2FDINv1MVC-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umermjd11/DINv1MVC) [![White Paper](https://img.shields.io/badge/White%20Paper-InfiniteZeroFoundation-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/InfiniteZeroFoundation/White-Paper) <br>
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Hardhat](https://img.shields.io/badge/Hardhat-FF9E0F?style=for-the-badge&logo=hardhat&logoColor=black) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+
+- Full-stack prototype implementing the **DIN Decentralized Auditing Protocol** and **DIN Decentralized Aggregation Protocol** for reward-incentivized federated learning.
+- Combines a **React** frontend, **FastAPI** API middleware, and **Hardhat (EVM)** smart-contract backend into an end-to-end decentralized coordination and auditing workflow.
+
+
 # AIchainVerse & Writing
 
 [![Website — aichainverse.github.io](https://img.shields.io/badge/Website-aichainverse.github.io-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aichainverse.github.io/)&nbsp;&nbsp;[![YouTube — AIchainVerse](https://img.shields.io/badge/YouTube-AIchainVerse-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AIchainVerse)&nbsp;&nbsp;[![Instagram — @aichainverse](https://img.shields.io/badge/Instagram-@aichainverse-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aichainverse/)&nbsp;&nbsp;[![LinkedIn — AIChainVerse](https://img.shields.io/badge/LinkedIn-AIChainVerse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/145533038/)&nbsp;&nbsp;[![Facebook — AIchainVerse](https://img.shields.io/badge/Facebook-AIchainVerse-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/aichainverse)&nbsp;&nbsp;[![TikTok — @aichainverse](https://img.shields.io/badge/TikTok-@aichainverse-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@aichainverse)&nbsp;&nbsp;[![Medium — @umermjd11](https://img.shields.io/badge/Medium-@umermjd11-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@umermjd11)
