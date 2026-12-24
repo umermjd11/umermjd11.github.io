@@ -35,8 +35,10 @@ author_profile: true
 
 - Open-source (MIT) read-only **Model Context Protocol (MCP) server** giving AI assistants (Claude Code, Desktop, VS Code, Cursor) natural-language access to live DIN DevNet state without handling wallets or private keys.
 - **Safety & reliability:** Subgraph-first queries with wall-clock, chain-head RPC freshness, and deployment-address mismatch guards (preventing stale-indexer hallucinations), falling back to `dincli` via an allow-listed subprocess runner with no shell access (including commit/reveal `k/n` counts via DevNet PR #422).
-- **Tools:** `gi_state`, `gi_participants`, `list_models`, `my_status` (wallet roles/submissions; assigned batches pending DevNet #453), `din_contracts`, and `dincli_version`.
-- **Engineering & deployment scaffolding:** Authenticated stateless **Streamable HTTP** (`/mcp`), non-root Python 3.12 **Docker** image, **Kubernetes** manifests (read-only rootfs, dropped capabilities, TLS Ingress), and SHA-pinned **GitHub Actions CI** (`uv`, Ruff, **52 passing tests**, container build) with a manual GHCR/`kubectl` deploy workflow (scaffolding; not yet cloud-provisioned).
+- **Tools:**
+  - On `master`: `gi_state`, `gi_participants`, `list_models`, `din_contracts`, `dincli_version`.
+  - On [`feat/my-status-tier3`](https://github.com/umermjd11/din-agent/tree/feat/my-status-tier3) *(not yet merged to `master`)*: `my_status` (wallet roles/submissions; assigned batches pending DevNet #453).
+- **Engineering & deployment scaffolding** on [`feat/tier4-remote-mcp`](https://github.com/umermjd11/din-agent/tree/feat/tier4-remote-mcp) *(built on `feat/my-status-tier3`, not yet merged to `master`)*: Authenticated stateless **Streamable HTTP** (`/mcp`), non-root Python 3.12 **Docker** image, **Kubernetes** manifests (read-only rootfs, dropped capabilities, TLS Ingress), and SHA-pinned **GitHub Actions CI** (`uv`, Ruff, **52 passing tests**, container build) with a manual GHCR/`kubectl` deploy workflow (scaffolding; not yet cloud-provisioned).
 
 
 # DIN Protocol — v1 Full-Stack Prototype (`DINv1MVC`)
